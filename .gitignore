@@ -1,0 +1,13 @@
+## ignore this folder or files ##
+/__pycache__
+/.vscode
+/.VSCodeCounter
+
+# python
+*.py[cod]
+.venv/
+.tools/
+.runs/
+
+# file 
+过程记录
