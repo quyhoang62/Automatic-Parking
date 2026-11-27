@@ -198,5 +198,4 @@ docs/                     Tài liệu kiến trúc
 
 ![Mô phỏng đỗ xe Case2](pictures/Case2/Case2.gif)
 
-Giấy phép: xem [LICENSE](LICENSE).
 "# Automatic-Parking" 
